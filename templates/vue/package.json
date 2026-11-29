@@ -13,7 +13,7 @@
     "dg:sandbox": "npx create-dg@latest --sandbox"
   },
   "dependencies": {
-    "dgclient": "^0.3.0",
+    "dgclient": "^0.5.0",
     "vue": "^3.5.0"
   },
   "devDependencies": {
